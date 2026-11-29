@@ -188,6 +188,22 @@
       "followUps": ["csv-export", "team-consolidation", "mcp-tools"]
     },
     {
+      "id": "billing-workflow",
+      "category": "Reporting",
+      "question": "Can SlipMeter help me prepare work for billing?",
+      "answer": "Yes. Billing details are optional and stay out of the everyday timer until you open them. A slip can carry a project or engagement, hourly rate, billing stage, and invoice reference. Workspace and client rate defaults reduce re-entry, monthly client hour budgets show when work is approaching its limit, and Reporting summarizes tracked value and work marked Ready to bill. SlipMeter prepares invoice-ready records; it does not send invoices or process payroll.",
+      "keywords": ["billing", "hourly rate", "value", "invoice", "ready to bill", "project", "engagement", "budget", "retainer"],
+      "followUps": ["reporting", "edit-slip", "manager-approval"]
+    },
+    {
+      "id": "idle-reminder",
+      "category": "Timer",
+      "question": "Does SlipMeter detect idle time or monitor my computer?",
+      "answer": "SlipMeter offers an optional, privacy-first idle reminder. After the locally configured period, it asks whether to remove the idle minutes from the running slip or keep them. The check stays on the Mac and records no app names, websites, screenshots, or keystrokes.",
+      "keywords": ["idle", "inactive", "away", "privacy", "monitor", "screenshots", "keystrokes", "remove idle time"],
+      "followUps": ["timer-basics", "billing-workflow", "local-storage"]
+    },
+    {
       "id": "csv-export",
       "category": "Reporting",
       "question": "Can I export my SlipMeter data?",
@@ -199,7 +215,7 @@
       "id": "team-consolidation",
       "category": "Teams",
       "question": "How can several SlipMeter users combine their data?",
-      "answer": "Teams have two paths. Without Network, each person exports complete slip data as CSV and a manager combines the files in SlipMeter reporting, a spreadsheet, or another database. With SlipMeter Network, organizations can invite members, retain member and device identity, and report across the shared repository. Automatic Mac-app synchronization is still the next connector during early access.",
+      "answer": "Teams have two paths. Without Network, each person exports complete slip data as CSV and a manager combines the files in SlipMeter reporting, a spreadsheet, or another database. With SlipMeter Network, organizations can invite members, connect approved devices, synchronize completed slips, retain member and device identity, and report across the shared repository. Local storage and CSV exports remain available when a team prefers a manual handoff.",
       "keywords": ["team", "multiple users", "combine", "consolidate", "manager", "organization", "shared reports", "sneakernet"],
       "followUps": ["network-overview", "csv-export", "network-pricing"]
     },
@@ -207,7 +223,7 @@
       "id": "network-overview",
       "category": "Network",
       "question": "How does SlipMeter Network work?",
-      "answer": "SlipMeter Network is an optional cloud service separate from ClickCoach. It provides a secure slip repository, organization dashboard, invitations, device controls, unified member reporting, and read-only MCP access. The repository and dashboard are live in early access. Automatic synchronization from the installed Mac app is the next connector, so local operation and manual CSV consolidation remain important today.",
+      "answer": "SlipMeter Network is an optional cloud service separate from ClickCoach. It provides a secure slip repository, organization dashboard, invitations, device controls, automatic synchronization from connected SlipMeter apps, unified member reporting, optional manager review, and read-only MCP access. Local operation and manual CSV consolidation remain available when Network is not connected.",
       "keywords": ["network", "cloud", "repository", "sync", "synchronize", "organization dashboard", "shared database"],
       "followUps": ["works-today", "team-consolidation", "network-security"]
     },
@@ -215,7 +231,7 @@
       "id": "manager-approval",
       "category": "Teams",
       "question": "Can a manager review and approve team slips?",
-      "answer": "Not yet. SlipMeter Network currently combines member slips for reporting, but it does not provide a manager approval queue or approved, returned, and pending-review states. This workflow is planned as an optional organization feature so enabling it will not change how individual or existing team users save and report slips.",
+      "answer": "Yes. A SlipMeter Network owner or administrator can optionally require review for newly synchronized slips. Managers can approve a pending slip or return it with a correction note. The member sees pending, approved, or returned status in the local app after synchronization, and a corrected returned slip re-enters review. Organizations that leave review off keep the normal save-and-report workflow.",
       "keywords": ["manager approval", "approve slips", "review slips", "approval queue", "pending review", "return slip", "supervisor"],
       "followUps": ["team-consolidation", "network-overview", "reporting"]
     },
