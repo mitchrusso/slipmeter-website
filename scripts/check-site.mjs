@@ -37,13 +37,14 @@ const required = [
   'A ClickCoach subscription or any ClickCoach features',
   '$19.97 per month',
   'https://buy.stripe.com/6oUeVdgZ87XW57I1j74gg00',
-  'https://network.slipmeter.app/api/download/register',
+  'action="/api/download-register"',
   'id="help-chat-launcher"',
   'SlipMeter Product Advisor',
   'Where is my data stored?',
   'How does a team get started?',
   'How would it work for my team?',
-  '/help-chat.js?v=2'
+  '/site.v2.js',
+  '/help-chat.v3.js'
 ];
 
 for (const value of required) {
@@ -82,7 +83,9 @@ for (const path of [
   'assets/slipmeter-pause-timer.png',
   'downloads/latest.json',
   'help/knowledge-base.json',
-  'help-chat.js',
+  'site.v2.js',
+  'help-chat.v3.js',
+  'api/download-register.js',
   'privacy/index.html',
   'terms/index.html'
 ]) {
@@ -119,5 +122,10 @@ for (const retiredIntegration of ['app.tinyemail.com', 'formspree.io', "'unsafe-
     throw new Error(`Retired or insecure delivery integration remains: ${retiredIntegration}`);
   }
 }
+
+if (!vercel.includes('"Access-Control-Allow-Origin", "value": "https://slipmeter.app"')) {
+  throw new Error('Static responses must override Vercel wildcard CORS with the canonical site origin');
+}
+if (!vercel.includes("form-action 'self'")) throw new Error('Forms must be limited to same-origin submission');
 
 console.log('SlipMeter standalone site checks passed.');

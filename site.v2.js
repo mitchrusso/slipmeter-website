@@ -84,7 +84,7 @@
       const couponApproved = await window.redeemSlipMeterCoupon(form);
       if (!couponApproved) return;
       const values = new FormData(form);
-      const response = await fetch(form.action, {
+      const response = await fetch('/api/download-register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

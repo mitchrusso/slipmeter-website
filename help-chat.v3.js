@@ -191,7 +191,11 @@
     const formLabel = form.querySelector('label');
     const starters = Array.from(panel.querySelectorAll('#help-chat-starters [data-help-question]'));
     if (title) title.textContent = 'SlipMeter How-to Assistant';
-    if (guideLabel) guideLabel.innerHTML = '<i aria-hidden="true"></i> Product guide';
+    if (guideLabel) {
+      const indicator = document.createElement('i');
+      indicator.setAttribute('aria-hidden', 'true');
+      guideLabel.replaceChildren(indicator, document.createTextNode(' Product guide'));
+    }
     if (welcome) welcome.textContent = 'Ask how to use SlipMeter, understand a slip state, correct a record, export data, or connect your team.';
     closeButton.setAttribute('aria-label', 'Close SlipMeter How-to Assistant');
     if (trialLink) trialLink.hidden = true;

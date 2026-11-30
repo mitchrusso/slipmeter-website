@@ -415,7 +415,7 @@
             <input id="slipmeter-coupon" type="text" name="coupon_code" autocomplete="off" placeholder="Enter your code" />
             <p class="coupon-status">Coupon usage is recorded when your registration is submitted.</p>
           </div>
-          <form id="download-form" class="download-form" action="https://network.slipmeter.app/api/download/register" method="POST">
+          <form id="download-form" class="download-form" action="/api/download-register" method="POST">
             <input type="hidden" name="coupon_code" value="" />
             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true" />
             <div class="form-row">
@@ -510,7 +510,7 @@
     <p class="help-chat-privacy">Answers come from the SlipMeter product guide. Your questions stay in this browser.</p>
   </aside>
 
-  <script src="/site.js?v=1" defer></script>
-  <script src="/help-chat.js?v=2" defer></script>
+  <script src="/site.v2.js" defer></script>
+  <script src="/help-chat.v3.js" defer></script>
 </body>
 </html>

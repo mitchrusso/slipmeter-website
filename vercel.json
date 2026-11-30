@@ -4,7 +4,9 @@
     {
       "source": "/(.*)",
       "headers": [
-        {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'sha256-mb3PBIsIlgtmKAL5+0j5tEJZ+X6d2IBzbKMAJNhjrf0='; style-src 'self'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://new.clickcoach.io https://network.slipmeter.app; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action https://network.slipmeter.app"},
+        {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'sha256-mb3PBIsIlgtmKAL5+0j5tEJZ+X6d2IBzbKMAJNhjrf0='; style-src 'self'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://new.clickcoach.io; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"},
+        {"key": "Access-Control-Allow-Origin", "value": "https://slipmeter.app"},
+        {"key": "Vary", "value": "Origin"},
         {"key": "X-Content-Type-Options", "value": "nosniff"},
         {"key": "X-Frame-Options", "value": "DENY"},
         {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
@@ -21,6 +23,10 @@
     {
       "source": "/downloads/(.*)",
       "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]
+    },
+    {
+      "source": "/(.*)\\.map",
+      "headers": [{"key": "Cache-Control", "value": "no-store"}]
     }
   ]
 }
