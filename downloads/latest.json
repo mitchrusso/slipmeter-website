@@ -1,6 +1,6 @@
 {
-  "version": "0.1.100",
+  "version": "0.1.101",
   "downloadUrl": "https://slipmeter.app/#download",
-  "notes": "Apple-notarized SlipMeter release with in-app AI help, feedback reporting, refined panel behavior, Network support, and update notifications.",
-  "sha256": "17a053e90476de41246ce70b63a9ebef983e38dc9973d45e5541cfdded34bb69"
+  "notes": "Brazilian Excel exports now preserve hours as numeric cells that can be summed and used in invoicing formulas across regional settings.",
+  "sha256": "77518bc936cca466e039fc1e45bf96432e6c085484674434b2aec6236abe6aec"
 }
